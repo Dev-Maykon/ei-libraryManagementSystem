@@ -10,10 +10,7 @@ preço, status e número total de livros disponíveis na Biblioteca.
 
 
 
-
-
 ![images](https://github.com/EduardoVitorInocencio/libraryManagementSystem-aulaSenai/assets/136349773/87c261b4-c666-4967-a131-9390c827a512)
-
 
 
 
